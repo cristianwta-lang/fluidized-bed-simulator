@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ground-900: #0a0d12;
+    --ground-800: #10141b;
+    --ground-700: #161b24;
+    --ground-600: #1f2630;
+    --ground-500: #2a323e;
+    --ink-100: #e6ecf2;
+    --ink-200: #b8c2cc;
+    --ink-300: #7d8893;
+    --ink-400: #525c66;
+    --ink-500: #363e47;
+    --cyan-500: #00bcd4;
+    --cyan-400: #3dd9eb;
+    --amber-500: #f59f0a;
+    --amber-400: #ffb84d;
+    --red-500: #ef3d52;
+    --red-400: #ff5b6e;
+  }
+
+  html, body {
+    height: 100%;
+    background-color: var(--ground-900);
+    color: var(--ink-200);
+    font-feature-settings: "ss01", "cv11", "tnum";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Native focus rings in cyan, but with discipline */
+  :focus-visible {
+    outline: 1px solid var(--cyan-500);
+    outline-offset: 2px;
+  }
+
+  /* Hide spin buttons on numeric inputs */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+
+  /* Range slider restyling — see slider.tsx for the actual track */
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    width: 100%;
+    height: 18px;
+  }
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 1px;
+    background: var(--ink-500);
+  }
+  input[type="range"]::-moz-range-track {
+    height: 1px;
+    background: var(--ink-500);
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 10px;
+    height: 10px;
+    background: var(--cyan-500);
+    border: none;
+    margin-top: -4.5px;
+    cursor: ew-resize;
+    transition: background 80ms ease-out;
+  }
+  input[type="range"]:hover::-webkit-slider-thumb { background: var(--cyan-400); }
+  input[type="range"]::-moz-range-thumb {
+    width: 10px;
+    height: 10px;
+    background: var(--cyan-500);
+    border: none;
+    cursor: ew-resize;
+  }
+}
+
+@layer utilities {
+  .text-mono {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  .hairline-b {
+    box-shadow: inset 0 -1px 0 0 var(--ink-500);
+  }
+  .hairline-t {
+    box-shadow: inset 0 1px 0 0 var(--ink-500);
+  }
+  .hairline-r {
+    box-shadow: inset -1px 0 0 0 var(--ink-500);
+  }
+  .hairline-l {
+    box-shadow: inset 1px 0 0 0 var(--ink-500);
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node \"C:/Users/crist/.claude/skills/impeccable/scripts/context.mjs\")",
+      "Bash(node \"C:/Users/crist/.claude/skills/impeccable/scripts/concept-seed.mjs\" --scope direction --mode persuade)",
+      "WebFetch(domain:impeccable.style)",
+      "Bash(npm --version)",
+      "Bash(npm view *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(dir C:\\\\Users\\\\crist\\\\OneDrive - Universidad Nacional de Colombia\\\\Escritorio\\\\PAGINA WEB *)"
+    ]
+  }
+}
