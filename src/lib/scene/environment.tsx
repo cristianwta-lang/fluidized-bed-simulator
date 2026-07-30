@@ -10,7 +10,7 @@ export function SceneEnvironment() {
       <ambientLight intensity={0.25} color="#1a2230" />
 
       {/* Hemisphere light for natural sky/ground gradient */}
-      <hemisphereLight skyColor="#b1e1ff" groundColor="#1a1a2e" intensity={0.4} />
+      <hemisphereLight color="#b1e1ff" groundColor="#1a1a2e" intensity={0.4} />
 
       {/* Key directional light to simulate main light source and cast shadows */}
       <directionalLight
